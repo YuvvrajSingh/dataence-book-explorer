@@ -1,0 +1,353 @@
+/* Orange Theme Color Scheme */
+:root {
+  --primary-orange: #ff6b35;
+  --secondary-orange: #ff8c42;
+  --light-orange: #ffb380;
+  --dark-orange: #e55a2b;
+  --accent-orange: #ff9f43;
+  --orange-gradient: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  --light-bg: #fff8f5;
+  --card-bg: #ffffff;
+  --text-dark: #2c3e50;
+  --text-light: #6c757d;
+  --shadow-orange: rgba(255, 107, 53, 0.2);
+  --shadow-light: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background: linear-gradient(135deg, #fff8f5 0%, #ffebe0 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Container Fluid Override */
+.container-fluid {
+  padding-left: 20px;
+  padding-right: 20px;
+  max-width: none;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: var(--orange-gradient) !important;
+  box-shadow: 0 4px 20px var(--shadow-orange);
+  border: none;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: 700;
+  font-size: 1.8rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.navbar-brand:hover {
+  color: #f8f9fa !important;
+}
+
+/* Book Cards */
+.book-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  height: 100%;
+  background: var(--card-bg);
+  border: 2px solid transparent;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px var(--shadow-light);
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px var(--shadow-orange);
+  border-color: var(--light-orange);
+}
+
+.book-image {
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.book-card:hover .book-image {
+  transform: scale(1.05);
+}
+
+.book-detail-image {
+  max-width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px var(--shadow-light);
+}
+
+/* Rating Stars */
+.rating-stars {
+  color: var(--accent-orange);
+  font-size: 1.1rem;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Search Container */
+.search-container {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px var(--shadow-light);
+  border: 1px solid var(--light-orange);
+}
+
+/* Form Controls */
+.form-control, .form-select {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  padding: 12px 15px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--primary-orange);
+  box-shadow: 0 0 0 0.2rem var(--shadow-orange);
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--orange-gradient);
+  border: none;
+  border-radius: 10px;
+  padding: 12px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px var(--shadow-orange);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #e55a2b 0%, #ff6b35 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--shadow-orange);
+}
+
+.btn-outline-secondary {
+  border: 2px solid var(--secondary-orange);
+  color: var(--secondary-orange);
+  border-radius: 10px;
+  padding: 12px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+  background: var(--secondary-orange);
+  border-color: var(--secondary-orange);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+  border: 2px solid var(--primary-orange);
+  color: var(--primary-orange);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary-orange);
+  border-color: var(--primary-orange);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  border: none;
+  border-radius: 10px;
+  padding: 12px 25px;
+  font-weight: 600;
+}
+
+/* Loading Spinner */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+}
+
+.spinner-border {
+  color: var(--primary-orange);
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px var(--shadow-light);
+  overflow: hidden;
+}
+
+.card-header {
+  background: var(--orange-gradient);
+  color: white;
+  border: none;
+  padding: 20px;
+  font-weight: 600;
+}
+
+.card-body {
+  padding: 25px;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.4;
+  min-height: 2.8rem;
+  margin-bottom: 15px;
+}
+
+/* Book Details */
+.book-details h1 {
+  color: var(--text-dark);
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.book-details .card {
+  border: 1px solid var(--light-orange);
+}
+
+/* Price */
+.text-success {
+  color: var(--accent-orange) !important;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Badges */
+.badge {
+  font-size: 0.9rem;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.bg-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+}
+
+.bg-danger {
+  background: linear-gradient(135deg, #dc3545 0%, #e74c3c 100%) !important;
+}
+
+/* Pagination */
+.pagination .page-link {
+  color: var(--primary-orange);
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  margin: 0 3px;
+  padding: 10px 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.pagination .page-link:hover {
+  background: var(--primary-orange);
+  border-color: var(--primary-orange);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.pagination .page-item.active .page-link {
+  background: var(--orange-gradient);
+  border-color: var(--primary-orange);
+  color: white;
+  box-shadow: 0 4px 15px var(--shadow-orange);
+}
+
+/* Alerts */
+.alert-danger {
+  background: linear-gradient(135deg, #f8d7da 0%, #f1c2c7 100%);
+  border: 1px solid #f5c6cb;
+  border-radius: 15px;
+  color: #721c24;
+}
+
+.alert-warning {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+  border: 1px solid #ffeaa7;
+  border-radius: 15px;
+  color: #856404;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .book-image {
+    height: 220px;
+  }
+  
+  .search-container {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .search-container .row.g-3 > div {
+    margin-bottom: 15px;
+  }
+  
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+  
+  .card-title {
+    font-size: 0.9rem;
+    min-height: 2.4rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .book-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .btn-primary, .btn-outline-secondary {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--light-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--light-orange);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-orange);
+}
